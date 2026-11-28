@@ -19,12 +19,13 @@ NAV = [
    ("why-genesys.html","Why us","Difference","Offline-first, simple, affordable, and ours."),
    ("find-your-system.html","Find your system","Chooser","Answer one question, get a recommendation."),
  ]),
- ("solutions.html","Solutions","g4",[
+ ("solutions.html","Solutions","g3",[
    ("solutions.html","All solutions","Overview","Compare the four systems side by side."),
    ("solutions-hmis.html","Genesys HMIS","Large practices","ERP-class automation across every department."),
    ("solutions-emr.html","Genesys EMR","Small to mid-scale","A clean clinical record at the centre of care."),
    ("solutions-clinical.html","Clinical Packages","Targeted","Specific clinical functions brought up to standard."),
    ("solutions-standalone.html","Stand-alone","Non-hospital","Laboratories, pharmacies and imaging centres."),
+   ("genesys-patient.html","Genesys Patient","For patients","The phone app for patients of Genesys hospitals."),
  ]),
  ("who-we-serve.html","Who we serve","g4",[
    ("who-we-serve.html","Everyone we serve","Overview","Four seats at the table, one system underneath."),
