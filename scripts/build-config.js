@@ -46,7 +46,9 @@ window.GENESYS_CONFIG = {
   SUPABASE_URL: ${JSON.stringify(url.replace(/\/$/, ''))},
   SUPABASE_ANON_KEY: ${JSON.stringify(key)},
   WHATSAPP: ${JSON.stringify(wa)},
-  EMAIL: ${JSON.stringify(mail)}
+  EMAIL: ${JSON.stringify(mail)},
+  // Web Analytics enabled in Vercel, 1 December 2026. Loads only for visitors who accept analytics.
+  VERCEL_ANALYTICS: true
 };
 `;
 fs.writeFileSync(target, out);
