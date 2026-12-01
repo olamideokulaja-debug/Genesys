@@ -221,7 +221,7 @@ $("#fSend").addEventListener("click", ()=>{
     "Name: "+name, "Email: "+email, "Facility: "+g("fFacility"),
     "Tier of interest: "+g("fTier"), "", "Message:", g("fMsg")||"-"
   ].join("\n");
-  const mailto = "mailto:cordor@genesys-health.com?subject="+
+  const mailto = "mailto:pm@genesys-health.com?subject="+
     encodeURIComponent("Genesys enquiry — "+(g("fFacility")||name))+
     "&body="+encodeURIComponent(lines);
   ok.className="form-ok show";

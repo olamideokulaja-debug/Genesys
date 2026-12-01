@@ -24,7 +24,7 @@ The `book-demo` Edge Function creates a calendar hold and emails everyone the in
      GOOGLE_SA_CLIENT_EMAIL="...@...iam.gserviceaccount.com" \
      GOOGLE_SA_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n" \
      GOOGLE_CALENDAR_ID="xxxx@group.calendar.google.com" \
-     TEAM_EMAIL="cordor@genesys-health.com"
+     TEAM_EMAIL="pm@genesys-health.com"
    ```
 5. Copy the function URL into `assets/config.js` → `BOOK_FN_URL`, redeploy.
 

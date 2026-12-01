@@ -140,7 +140,7 @@ EXP_BODY = r"""
           <p class="gx-pnote" id="gxPriceNote"></p>
           <div class="gx-row" style="margin-top:16px">
             <a class="gx-btn gx-btn-primary" href="contact.html">Request a quote &rarr;</a>
-            <a class="gx-btn gx-btn-ghost" href="mailto:cordor@genesys-health.com?subject=Genesys%20pricing%20enquiry">cordor@genesys-health.com</a>
+            <a class="gx-btn gx-btn-ghost" href="mailto:pm@genesys-health.com?subject=Genesys%20pricing%20enquiry">pm@genesys-health.com</a>
           </div>
         </div>
       </section>

@@ -7,7 +7,7 @@
  *   SUPABASE_URL        https://xxxx.supabase.co
  *   SUPABASE_ANON_KEY   eyJhbGciOi...
  *   WHATSAPP            2347047999337        (optional)
- *   CONTACT_EMAIL       cordor@genesys-health.com  (optional)
+ *   CONTACT_EMAIL       pm@genesys-health.com  (optional)
  *
  * If the variables are absent, the existing assets/config.js is left untouched,
  * so local previews and manual editing keep working.
@@ -19,7 +19,7 @@ const target = path.join(__dirname, '..', 'assets', 'config.js');
 const url  = (process.env.SUPABASE_URL || '').trim();
 const key  = (process.env.SUPABASE_ANON_KEY || '').trim();
 const wa   = (process.env.WHATSAPP || '2347047999337').trim();
-const mail = (process.env.CONTACT_EMAIL || 'cordor@genesys-health.com').trim();
+const mail = (process.env.CONTACT_EMAIL || 'pm@genesys-health.com').trim();
 
 if (!url || !key) {
   console.log('[genesys] SUPABASE_URL / SUPABASE_ANON_KEY not set — keeping existing assets/config.js');

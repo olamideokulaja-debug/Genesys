@@ -7,7 +7,7 @@
 //            GOOGLE_SA_CLIENT_EMAIL="...@...iam.gserviceaccount.com" \
 //            GOOGLE_SA_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n" \
 //            GOOGLE_CALENDAR_ID="the-calendar-id@group.calendar.google.com" \
-//            TEAM_EMAIL="cordor@genesys-health.com"
+//            TEAM_EMAIL="pm@genesys-health.com"
 //
 // Setup: create a Google Cloud service account, enable the Calendar API, then
 // SHARE the target Google Calendar with the service-account email as
@@ -86,7 +86,7 @@ Deno.serve(async (req) => {
   if (!row.email || !row.full_name) return json({ error: "missing name/email" }, 400);
 
   const calId = Deno.env.get("GOOGLE_CALENDAR_ID");
-  const team = Deno.env.get("TEAM_EMAIL") || "cordor@genesys-health.com";
+  const team = Deno.env.get("TEAM_EMAIL") || "pm@genesys-health.com";
   if (!calId) return json({ ok: true, note: "calendar not configured; lead captured only" });
 
   // Build the event window. If no date given, hold provisionally one week out.

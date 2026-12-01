@@ -64,7 +64,7 @@ SUN=('<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="curren
 
 NOFLASH = r'''<script>(function(){try{var c=JSON.parse(localStorage.getItem("gx-consent")||"null");if(c&&c.preferences){var t=localStorage.getItem("gx-theme");if(t)document.documentElement.setAttribute("data-theme",t);if(localStorage.getItem("gx-lite")==="1")document.documentElement.setAttribute("data-lite","");if(localStorage.getItem("gx-motion")==="off")document.documentElement.setAttribute("data-motion","off");}}catch(e){}})();</script>'''
 
-JSONLD = '<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Genesys Health Information Systems Limited","url":"https://www.genesys-health.com/","logo":"https://www.genesys-health.com/assets/genesys-logo@2x.png","email":"cordor@genesys-health.com","telephone":"+2347047999337","foundingDate":"2017","address":{"@type":"PostalAddress","streetAddress":"21a Fatai Idowu Arobieke Street, Off Admiralty Way, Lekki Phase 1","addressLocality":"Lagos","addressRegion":"Lagos","addressCountry":"NG"},"areaServed":"NG"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Genesys Health","url":"https://www.genesys-health.com/"}</script>'
+JSONLD = '<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Genesys Health Information Systems Limited","url":"https://www.genesys-health.com/","logo":"https://www.genesys-health.com/assets/genesys-logo@2x.png","email":"pm@genesys-health.com","telephone":"+2347047999337","foundingDate":"2017","address":{"@type":"PostalAddress","streetAddress":"21a Fatai Idowu Arobieke Street, Off Admiralty Way, Lekki Phase 1","addressLocality":"Lagos","addressRegion":"Lagos","addressCountry":"NG"},"areaServed":"NG"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Genesys Health","url":"https://www.genesys-health.com/"}</script>'
 
 IMPORTMAP = '<script type="importmap">{"imports":{"three":"/assets/vendor/three.module.js"}}</script>'
 
@@ -192,7 +192,7 @@ FOOT=f"""
 <footer><div class="wrap">
   <div class="foot-grid">
     <div><div class="brand" style="margin-bottom:12px">{LOGO}</div>
-      <p class="addr">Genesys Health Information Systems Limited<br>21a Fatai Idowu Arobieke Street,<br>Off Admiralty Way, Lekki Phase 1, Lagos<br><br>Enquiries: +234 704 799 9337<br>cordor@genesys-health.com</p></div>
+      <p class="addr">Genesys Health Information Systems Limited<br>21a Fatai Idowu Arobieke Street,<br>Off Admiralty Way, Lekki Phase 1, Lagos<br><br>Enquiries: +234 704 799 9337<br>pm@genesys-health.com</p></div>
     <div class="fcol"><h4>Solutions</h4><a href="solutions-hmis.html">Genesys HMIS</a><a href="solutions-emr.html">Genesys EMR</a><a href="solutions-clinical.html">Clinical Packages</a><a href="solutions-standalone.html">Stand-alone Packages</a></div>
     <div class="fcol"><h4>Company</h4><a href="about.html">Our story</a><a href="team.html">The team</a><a href="security.html">Security</a><a href="implementation.html">Implementation</a></div>
     <div class="fcol"><h4>Stay in the loop</h4><p class="addr" style="margin-bottom:4px">Stories from Genesys and news from the sector.</p>
@@ -1242,13 +1242,13 @@ privacy = phead("Privacy","Privacy Notice","How Genesys collects, uses and prote
 <div class="callout"><p><b>In short.</b> We collect only what you give us through the demo form, the chat, the
 newsletter box or a data rights request. We use it to reply to you and to run our business. We do not sell it.
 You can ask to see it, correct it or have it deleted at any time by emailing
-<a href="mailto:cordor@genesys-health.com" style="color:var(--blue);font-weight:600">cordor@genesys-health.com</a>.</p></div>
+<a href="mailto:pm@genesys-health.com" style="color:var(--blue);font-weight:600">pm@genesys-health.com</a>.</p></div>
 
 <h2>1. Who we are</h2>
 <p>The data controller is {CONTROLLER}</p>
 <p>Questions about this notice, or about how we handle personal data, go to our data protection contact at
-<a href="mailto:cordor@genesys-health.com">cordor@genesys-health.com</a> or +234 704 799 9337.</p>
-<p>For data protection matters, contact us at <a href="mailto:cordor@genesys-health.com">cordor@genesys-health.com</a>. Where the law requires us to appoint a Data Protection Officer or register with the Nigeria Data Protection Commission, those details will be published here.</p>
+<a href="mailto:pm@genesys-health.com">pm@genesys-health.com</a> or +234 704 799 9337.</p>
+<p>For data protection matters, contact us at <a href="mailto:pm@genesys-health.com">pm@genesys-health.com</a>. Where the law requires us to appoint a Data Protection Officer or register with the Nigeria Data Protection Commission, those details will be published here.</p>
 
 <h2>2. What this notice covers</h2>
 <p>This notice covers personal data we collect through this website. It does not cover patient data held inside
@@ -1311,7 +1311,7 @@ safeguards with the recipient that carry an adequate level of protection.</p>
   <li>complain to the Nigeria Data Protection Commission.</li>
 </ul>
 <p>Use our <a href="data-request.html">data rights request form</a> or email
-<a href="mailto:cordor@genesys-health.com">cordor@genesys-health.com</a>. We respond within 30 days and never
+<a href="mailto:pm@genesys-health.com">pm@genesys-health.com</a>. We respond within 30 days and never
 charge for a first request.</p>
 
 <h2>8. How we protect it</h2>
@@ -1333,7 +1333,7 @@ data from children through it. If you believe a child has sent us personal data,
 on the site.</p>
 
 <h2>12. Complaints</h2>
-<p>Please raise concerns with us first at <a href="mailto:cordor@genesys-health.com">cordor@genesys-health.com</a>.
+<p>Please raise concerns with us first at <a href="mailto:pm@genesys-health.com">pm@genesys-health.com</a>.
 You also have the right to complain directly to the Nigeria Data Protection Commission (NDPC).</p>
 
 <div class="callout"><p><b>Note.</b> This notice describes our actual practice and is drafted to align with the
@@ -1413,7 +1413,7 @@ this website. Nothing here limits liability that cannot lawfully be limited.</p>
 <p>These terms are governed by the laws of the Federal Republic of Nigeria, and the courts of Lagos State have
 jurisdiction.</p>
 <h2>11. Contact</h2>
-<p><a href="mailto:cordor@genesys-health.com">cordor@genesys-health.com</a> &middot; +234 704 799 9337</p>
+<p><a href="mailto:pm@genesys-health.com">pm@genesys-health.com</a> &middot; +234 704 799 9337</p>
 <div class="callout"><p><b>Note.</b> These terms are a working draft prepared alongside the site build. Have them
 reviewed by a Nigerian qualified lawyer before you rely on them.</p></div>
 </div></div></section>
@@ -1505,14 +1505,14 @@ contact=phead("Contact","See Genesys on <em>your own workflow.</em>",
     <button class="btn btn-primary" type="button" id="formBtn">Request a demo <span class="arrow">&rarr;</span></button>
     <div class="form-ok" id="formOk"></div>
     <p class="muted" style="margin-top:10px;font-size:13.5px">We reply within one business day. Enquiries reach
-      <a href="mailto:cordor@genesys-health.com" style="color:var(--blue);font-weight:600">cordor@genesys-health.com</a>
+      <a href="mailto:pm@genesys-health.com" style="color:var(--blue);font-weight:600">pm@genesys-health.com</a>
       and <a href="https://wa.me/2347047999337" target="_blank" rel="noopener" style="color:var(--blue);font-weight:600">+234 704 799 9337</a>.</p>
   </div>
   <div class="reveal d1">
     <div class="figure"><img src="assets/img/new_lobby.jpg" alt="A practice manager helping patients at a hospital reception desk" style="aspect-ratio:2/1"></div>
     <div style="margin-top:20px"><span class="eyebrow">Come and see us</span>
       <p class="addr" style="margin-top:10px;font-size:15px">Genesys Health Information Systems Limited<br>21a Fatai Idowu Arobieke Street,<br>Off Admiralty Way, Lekki Phase 1, Lagos</p>
-      <p class="addr" style="margin-top:12px;font-size:15px"><b style="color:var(--text)">+234 704 799 9337</b><br>cordor@genesys-health.com</p>
+      <p class="addr" style="margin-top:12px;font-size:15px"><b style="color:var(--text)">+234 704 799 9337</b><br>pm@genesys-health.com</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
         <a class="btn btn-ghost" href="#">Chat on WhatsApp</a><a class="btn btn-ghost" href="#">Book a consultation</a></div></div>
     <div class="acc" style="margin-top:24px">

@@ -33,7 +33,7 @@ genesys-site/
 
 - *Without Supabase* — when a visitor submits, the form validates their details and then offers
   **Send by email**, **Send on WhatsApp** and **Copy details**, each pre-filled with everything they
-  typed. The enquiry reaches cordor@genesys-health.com or +234 704 799 9337 either way. Nothing is lost.
+  typed. The enquiry reaches pm@genesys-health.com or +234 704 799 9337 either way. Nothing is lost.
 - *With Supabase* — the submission is saved silently to your `leads` table and the visitor just sees
   a thank-you. No extra click for them, and you get every enquiry in one dashboard.
 
@@ -58,7 +58,7 @@ Connect it when you are ready:
    | `SUPABASE_URL` | `https://xxxx.supabase.co` |
    | `SUPABASE_ANON_KEY` | your anon public key |
    | `WHATSAPP` | `2347047999337` *(optional)* |
-   | `CONTACT_EMAIL` | `cordor@genesys-health.com` *(optional)* |
+   | `CONTACT_EMAIL` | `pm@genesys-health.com` *(optional)* |
 
    Then **Deployments → ⋯ → Redeploy**. `scripts/build-config.js` runs on every deploy and
    writes `assets/config.js` from those variables. If the variables are missing it leaves the
@@ -95,7 +95,7 @@ For email alerts on new leads, add a Database Webhook on `leads` pointing at you
 
 ## Enquiries
 Demo requests, chat messages and the contact page all point to:
-**cordor@genesys-health.com** and **+234 704 799 9337** (also the WhatsApp number).
+**pm@genesys-health.com** and **+234 704 799 9337** (also the WhatsApp number).
 Change both in `assets/config.js` and in the footer block of `build.py`.
 
 ## Data protection (NDPA 2023)

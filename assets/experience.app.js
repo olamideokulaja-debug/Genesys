@@ -157,7 +157,7 @@ if (ROOT){
       ok.textContent="Please add your name and a valid work email so we can reply.";
       $("#"+(!name?"gxName":"gxEmail")).focus(); return; }
     const lines=["Genesys enquiry via the site","","Name: "+name,"Email: "+email,"Facility: "+g("gxFacility"),"Tier of interest: "+g("gxTier"),"","Message:",g("gxMsg")||"-"].join("\n");
-    const mailto="mailto:cordor@genesys-health.com?subject="+encodeURIComponent("Genesys enquiry — "+(g("gxFacility")||name))+"&body="+encodeURIComponent(lines);
+    const mailto="mailto:pm@genesys-health.com?subject="+encodeURIComponent("Genesys enquiry — "+(g("gxFacility")||name))+"&body="+encodeURIComponent(lines);
     ok.className="gx-form-ok show";
     ok.innerHTML=`Thank you, ${name.split(" ")[0]}. Choose how to send it: `+
       `<a href="${mailto}" style="color:var(--gx-ok);font-weight:600;margin-left:6px">open email</a> &middot; `+
