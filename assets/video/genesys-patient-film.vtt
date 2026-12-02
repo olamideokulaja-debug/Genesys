@@ -1,161 +1,173 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:03.833
-You wait an hour to be told the doctor is not in today.
+00:00:00.600 --> 00:00:06.600
+Ifeoma is unwell. She wants a doctor she can trust, at a price she knows.
 
 2
-00:00:03.833 --> 00:00:06.700
-Your test was done last week, and nobody has called.
+00:00:07.700 --> 00:00:11.970
+Genesys Patient puts hospitals on her phone, on iPhone and Android.
 
 3
-00:00:10.600 --> 00:00:13.624
-Genesys Patient puts your hospital in your hand,
+00:00:14.100 --> 00:00:17.400
+She signs up, and a code on WhatsApp confirms her phone.
 
 4
-00:00:13.624 --> 00:00:15.010
-on iPhone and Android.
+00:00:18.400 --> 00:00:23.857
+Before anything else, 4 questions check for an emergency. If there is one,
 
 5
-00:00:16.000 --> 00:00:17.200
-This is Ifeoma.
+00:00:23.857 --> 00:00:29.461
+the app tells her to go to the nearest emergency department, or to call 112,
 
 6
-00:00:20.200 --> 00:00:22.280
-Her hospital uses Genesys,
+00:00:29.461 --> 00:00:33.590
+or 767 in Lagos. Only when there is none does she go on.
 
 7
-00:00:22.280 --> 00:00:26.600
-so everything they hold for her is here, in one place.
+00:00:34.600 --> 00:00:38.821
+She sees the Genesys hospitals near her, with their fees,
 
 8
-00:00:29.600 --> 00:00:30.857
-She needs to be seen.
+00:00:38.821 --> 00:00:43.930
+their doctors' specialities, their services and the HMOs they accept.
 
 9
-00:00:30.857 --> 00:00:32.234
-She chooses the clinic,
+00:00:44.930 --> 00:00:48.334
+She registers with the details the front desk would ask for,
 
 10
-00:00:32.234 --> 00:00:35.406
-sees the times that are actually free, and books one.
+00:00:48.334 --> 00:00:51.340
+and can add her children or a parent she looks after.
 
 11
-00:00:35.406 --> 00:00:38.518
-If something comes up, she can move it or cancel it,
+00:00:52.340 --> 00:00:56.385
+Then she chooses how to be seen: a visit at the hospital,
 
 12
-00:00:38.518 --> 00:00:41.810
-and the time goes back to the clinic for somebody else.
+00:00:56.385 --> 00:01:01.068
+or a 15 minute video consultation with a doctor she picks by name,
 
 13
-00:00:48.600 --> 00:00:51.805
-Before her visit, the app asks where it hurts.
+00:01:01.068 --> 00:01:02.700
+speciality and licence.
 
 14
-00:00:51.805 --> 00:00:55.427
-She taps the place on the body, says what she feels,
+00:01:03.700 --> 00:01:08.300
+She pays through Paystack, and her receipt comes to the app and to WhatsApp.
 
 15
-00:00:55.427 --> 00:00:57.865
-how long and how bad, and sends it.
+00:01:09.300 --> 00:01:13.020
+Before the call, she can show the doctor where it hurts on a body map.
 
 16
-00:00:57.865 --> 00:00:59.885
-If she chooses a danger sign,
+00:01:15.500 --> 00:01:20.363
+Her video consultation is booked. WhatsApp reminds her the day before,
 
 17
-00:00:59.885 --> 00:01:03.090
-the app tells her to come to the hospital now.
+00:01:20.363 --> 00:01:23.350
+and again 15 minutes before, with the link.
 
 18
-00:01:07.000 --> 00:01:10.398
-Her answers are waiting for the doctor before she walks in,
+00:01:24.360 --> 00:01:27.116
+Her answers reach the doctor before the call,
 
 19
-00:01:10.398 --> 00:01:12.990
-so the visit starts with what matters to her.
+00:01:27.116 --> 00:01:30.300
+so the consultation begins with what matters to her.
 
 20
-00:01:14.000 --> 00:01:17.225
-If she cannot come in, she can see the doctor by video.
+00:01:31.300 --> 00:01:35.417
+On the call, the doctor sees her beside her record. If the line drops,
 
 21
-00:01:17.225 --> 00:01:20.040
-She chooses a video consultation when she books.
+00:01:35.417 --> 00:01:37.710
+they carry on by sound or by telephone.
 
 22
-00:01:20.800 --> 00:01:23.123
-At her time, she joins from the app.
+00:01:41.300 --> 00:01:45.250
+He orders a blood test and prescribes her medicine from the same screen.
 
 23
-00:01:23.123 --> 00:01:26.543
-The doctor sees her on his laptop, beside her record,
+00:01:46.250 --> 00:01:50.230
+She need not go to the hospital for her medicine or her test.
 
 24
-00:01:26.543 --> 00:01:28.930
-and writes up the visit as they talk.
+00:01:50.230 --> 00:01:54.993
+If the hospital opts in, she chooses a pharmacy or a laboratory near her,
 
 25
-00:01:31.000 --> 00:01:34.718
-He orders her tests and prescribes, just as he would in the clinic,
+00:01:54.993 --> 00:01:58.908
+or wherever suits her, sees the prices, and pays in the app.
 
 26
-00:01:34.718 --> 00:01:37.270
-and the visit goes on her bill like any other.
+00:01:58.908 --> 00:02:02.040
+A test result goes to the doctor who ordered it.
 
 27
-00:01:38.000 --> 00:01:40.930
-Afterwards, the app tells her where to go for her tests,
+00:02:03.040 --> 00:02:07.360
+If the pharmacy delivers, she can have her medicine brought to her door,
 
 28
-00:01:40.930 --> 00:01:43.390
-and she chooses where to collect her medicines.
+00:02:07.360 --> 00:02:08.980
+for the pharmacy's own fee.
 
 29
-00:01:51.200 --> 00:01:54.858
-When the hospital releases a result, it appears here,
+00:02:09.980 --> 00:02:14.549
+If she collects in person, a code lets her pick up straight from the pharmacy.
 
 30
-00:01:54.858 --> 00:01:56.514
-in words she can follow.
+00:02:14.549 --> 00:02:17.947
+The doctor is told which pharmacy or laboratory she chose,
 
 31
-00:01:56.514 --> 00:01:59.275
-A result that is not ready yet says why.
+00:02:17.947 --> 00:02:20.290
+so he can follow up if there is a delay.
 
 32
-00:01:59.275 --> 00:02:03.830
-And when she opens one, the hospital can see that she has read it.
+00:02:21.290 --> 00:02:24.930
+The laboratory sends the result to the doctor. He reviews it,
 
 33
-00:02:07.000 --> 00:02:09.751
-Her bill shows every line that made it up,
+00:02:24.930 --> 00:02:26.720
+then releases it to her phone.
 
 34
-00:02:09.751 --> 00:02:13.550
-so a question at the desk is about one charge on one date.
+00:02:31.190 --> 00:02:33.221
+If the laboratory corrects a result,
 
 35
-00:02:17.200 --> 00:02:19.966
-Every message the hospital sent her is kept here,
+00:02:33.221 --> 00:02:36.210
+the doctor reviews the correction before she sees it.
 
 36
-00:02:19.966 --> 00:02:21.660
-even if she changes her phone.
+00:02:38.990 --> 00:02:39.834
+In My records,
 
 37
-00:02:22.400 --> 00:02:27.000
-And a four-digit PIN means the next person to pick up her phone cannot open the app.
+00:02:39.834 --> 00:02:43.933
+she adds her own blood pressure readings and letters from elsewhere.
 
 38
-00:02:31.200 --> 00:02:34.236
-Your visits, your results and your bills.
+00:02:43.933 --> 00:02:47.368
+The app marks a reading at or above the NICE home figure,
 
 39
-00:02:34.236 --> 00:02:36.310
-Your hospital, in your hand.
+00:02:47.368 --> 00:02:52.130
+and once she shares them with her hospital, her doctor sees them on her record.
 
 40
-00:02:44.800 --> 00:02:46.660
+00:02:53.990 --> 00:02:59.048
+And if the hospital she already attends runs Genesys, her visits, her results,
+
+41
+00:02:59.048 --> 00:03:02.160
+her bills and its messages are all here as well.
+
+42
+00:03:04.190 --> 00:03:09.333
+Your visits, your results and your bills. Your hospital, in your hand.
+
+43
+00:03:09.333 --> 00:03:11.610
 Download Genesys Patient today.
