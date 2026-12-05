@@ -45,262 +45,262 @@ medicine, her record carries an Aesthetics button.
 It opens her treatment sessions in the page, beside the rest of her record.
 
 12
-00:01:02.200 --> 00:01:05.740
+00:01:02.200 --> 00:01:05.120
 The doctor agrees a course of chemical peels.
 
 13
-00:01:06.200 --> 00:01:10.160
+00:01:05.600 --> 00:01:09.800
 A doctor or nurse records each session as it is done.
 
 14
-00:01:10.600 --> 00:01:14.310
+00:01:10.300 --> 00:01:14.060
 The treatment, the date and the area treated.
 
 15
-00:01:14.800 --> 00:01:18.420
+00:01:14.500 --> 00:01:18.290
 The product and its batch number, from the packaging.
 
 16
-00:01:18.900 --> 00:01:23.465
+00:01:18.700 --> 00:01:23.306
 The settings or units, as the clinician writes them.
 
 17
-00:01:23.465 --> 00:01:28.820
-Genesys holds no dose, setting or interval, and checks none.
+00:01:23.306 --> 00:01:28.620
+Genesys does not set or check doses, settings or intervals.
 
 18
-00:01:29.200 --> 00:01:32.931
+00:01:29.100 --> 00:01:33.212
 Her Fitzpatrick skin type, the number of the consent
 
 19
-00:01:32.931 --> 00:01:36.160
+00:01:33.212 --> 00:01:36.770
 form she signed, and the date of her review.
 
 20
-00:01:36.600 --> 00:01:40.026
+00:01:37.200 --> 00:01:40.282
 The session sits on her record with the name of
 
 21
-00:01:40.026 --> 00:01:43.670
+00:01:40.282 --> 00:01:43.560
 who recorded it and the branch where it was done.
 
 22
-00:01:44.200 --> 00:01:49.290
+00:01:44.000 --> 00:01:50.170
 A session entered in error is struck out with a reason, and stays in view.
 
 23
-00:01:49.700 --> 00:01:53.808
+00:01:50.600 --> 00:01:55.059
 Each hospital keeps its own treatment list. Once a
 
 24
-00:01:53.808 --> 00:01:57.670
+00:01:55.059 --> 00:01:59.250
 name is on it, every session is named from it.
 
 25
-00:01:58.100 --> 00:02:01.370
+00:01:59.700 --> 00:02:03.320
 A PRP session carries its blood sample.
 
 26
-00:02:01.900 --> 00:02:07.820
+00:02:03.800 --> 00:02:10.040
 When the blood is drawn, Genesys gives the tube a label to write on it at the bedside.
 
 27
-00:02:08.200 --> 00:02:11.515
+00:02:10.500 --> 00:02:14.303
 After processing, the sample is used only when
 
 28
-00:02:11.515 --> 00:02:15.190
+00:02:14.303 --> 00:02:18.520
 the label typed from the tube matches her session.
 
 29
-00:02:15.700 --> 00:02:18.560
+00:02:19.000 --> 00:02:21.920
 A label from another tube is refused.
 
 30
-00:02:21.400 --> 00:02:24.970
+00:02:24.700 --> 00:02:28.270
 Before the first peel, the nurse takes a photo.
 
 31
-00:02:25.400 --> 00:02:28.920
+00:02:28.800 --> 00:02:32.320
 It is filed on the session as a before photo.
 
 32
-00:02:29.400 --> 00:02:33.930
+00:02:32.700 --> 00:02:37.230
 At her review, an after photo is filed on the same session.
 
 33
-00:02:34.300 --> 00:02:37.930
+00:02:37.700 --> 00:02:41.330
 The two sit side by side on her record.
 
 34
-00:02:38.400 --> 00:02:46.350
+00:02:41.800 --> 00:02:49.750
 Photos are filed as clinical, so only staff with clinical access to her record can open them.
 
 35
-00:02:49.200 --> 00:02:52.510
+00:02:52.600 --> 00:02:55.890
 The skin treatment record holds her skin assessment.
 
 36
-00:02:53.000 --> 00:03:00.360
+00:02:56.300 --> 00:03:03.110
 15 measures, from sebum to collagen, each with its colour band and its figure.
 
 37
-00:03:00.800 --> 00:03:05.270
-Genesys gives the colours no meaning and holds no range.
+00:03:03.600 --> 00:03:09.620
+The clinic decides what each colour means. Genesys adds no ranges.
 
 38
-00:03:05.700 --> 00:03:10.920
+00:03:10.000 --> 00:03:15.620
 Then the treatment plan, and her morning and evening skincare routines.
 
 39
-00:03:11.400 --> 00:03:16.890
+00:03:16.100 --> 00:03:21.330
 The wellness record holds her body composition, page by page.
 
 40
-00:03:17.300 --> 00:03:23.810
-Each value is kept with its range and flag. Genesys works out none.
+00:03:21.800 --> 00:03:27.410
+Each value is kept with its range and flag, exactly as entered.
 
 41
-00:03:24.300 --> 00:03:31.970
+00:03:27.900 --> 00:03:35.510
 The body map shows each arm, the trunk and each leg, shaded as its values are typed.
 
 42
-00:03:32.400 --> 00:03:37.430
+00:03:35.900 --> 00:03:41.040
 The figure faces you, so her right is on your left.
 
 43
-00:03:37.900 --> 00:03:45.010
+00:03:41.500 --> 00:03:48.900
 The saved record shows each part's fat, muscle and impedance on the same figure.
 
 44
-00:03:45.400 --> 00:03:50.485
+00:03:49.400 --> 00:03:54.425
 Height, weight, blood pressure, pulse, oxygen and
 
 45
-00:03:50.485 --> 00:03:55.570
+00:03:54.425 --> 00:03:59.450
 temperature go onto today's visit as her vitals.
 
 46
-00:03:56.100 --> 00:03:59.800
+00:03:59.900 --> 00:04:03.582
 The clinician picks the visceral fat band and
 
 47
-00:03:59.800 --> 00:04:04.240
+00:04:03.582 --> 00:04:08.000
 writes the working diagnoses and the lifestyle boxes.
 
 48
-00:04:07.000 --> 00:04:10.610
+00:04:10.800 --> 00:04:14.410
 Her husband, Segun, wants to give her a session as a gift.
 
 49
-00:04:11.100 --> 00:04:15.900
+00:04:14.900 --> 00:04:19.700
 Gift vouchers sit on the Bills screen, for the front desk and finance.
 
 50
-00:04:16.400 --> 00:04:23.844
+00:04:20.100 --> 00:04:27.544
 The desk takes the payment through the hospital's own receipting, then records the voucher: what
 
 51
-00:04:23.844 --> 00:04:29.040
+00:04:27.544 --> 00:04:32.740
 it is for, who bought it, who it is for, and how long it is valid.
 
 52
-00:04:29.500 --> 00:04:32.480
+00:04:33.200 --> 00:04:36.180
 Genesys gives it a code to write on the card.
 
 53
-00:04:32.900 --> 00:04:36.072
+00:04:36.600 --> 00:04:39.772
 The voucher's money is recorded by its receipt
 
 54
-00:04:36.072 --> 00:04:39.520
+00:04:39.772 --> 00:04:43.220
 reference, and it is not raised on anyone's bill.
 
 55
-00:04:39.900 --> 00:04:46.250
+00:04:43.700 --> 00:04:50.050
 When Funmilayo comes in, the desk enters the code and chooses her from the register.
 
 56
-00:04:46.700 --> 00:04:51.230
+00:04:50.500 --> 00:04:55.030
 A voucher is used once, and it cannot be used again.
 
 57
-00:04:51.700 --> 00:04:56.250
+00:04:55.500 --> 00:05:00.050
 Finance can cancel a voucher not yet used, with a reason.
 
 58
-00:04:59.100 --> 00:05:03.680
+00:05:02.900 --> 00:05:07.480
 Her doctor also suggests a 12-week weight and metabolic programme.
 
 59
-00:05:04.200 --> 00:05:08.319
+00:05:07.900 --> 00:05:12.019
 Her exercise plan sits on the same record: the
 
 60
-00:05:08.319 --> 00:05:13.780
+00:05:12.019 --> 00:05:17.480
 activity, how often, how long, and the intensity as written.
 
 61
-00:05:14.200 --> 00:05:18.470
+00:05:18.000 --> 00:05:22.270
 Finance sets the programme as a course package: its
 
 62
-00:05:18.470 --> 00:05:22.740
+00:05:22.270 --> 00:05:26.540
 price, how long it is valid, and what it includes.
 
 63
-00:05:23.200 --> 00:05:28.420
+00:05:26.900 --> 00:05:32.120
 Doctor reviews, blood tests and any medicines the programme covers.
 
 64
-00:05:28.900 --> 00:05:33.310
+00:05:32.600 --> 00:05:37.010
 The desk sells it, and the price is added to her bill.
 
 65
-00:05:33.700 --> 00:05:39.500
+00:05:37.500 --> 00:05:43.300
 Each review and each test is recorded against the programme as it is given.
 
 66
-00:05:40.000 --> 00:05:44.150
+00:05:43.700 --> 00:05:47.850
 Anything beyond what is included is refused.
 
 67
-00:05:44.600 --> 00:05:50.330
+00:05:48.300 --> 00:05:54.030
 The drip chart is for any intravenous medicine given outside the ward.
 
 68
-00:05:50.700 --> 00:05:54.969
+00:05:54.500 --> 00:05:58.769
 Once pharmacy has dispensed it, the nurse starts it on
 
 69
-00:05:54.969 --> 00:05:59.000
+00:05:58.769 --> 00:06:02.800
 the drip chart: the time, and the rate as written.
 
 70
-00:05:59.500 --> 00:06:06.300
+00:06:03.300 --> 00:06:10.100
 When it stops, she records whether there was a reaction, and each step names who did it.
 
 71
-00:06:09.100 --> 00:06:13.809
+00:06:12.900 --> 00:06:17.609
 Aesthetics and lifestyle medicine is switched on hospital by
 
 72
-00:06:13.809 --> 00:06:17.340
+00:06:17.609 --> 00:06:21.140
 hospital. Where it is off, none of it shows.
 
 73
-00:06:17.800 --> 00:06:22.827
+00:06:21.600 --> 00:06:26.627
 Each person sees what their role allows: the doctor and nurse record
 
 74
-00:06:22.827 --> 00:06:28.520
+00:06:26.627 --> 00:06:32.320
 sessions, the desk sells vouchers and packages, and finance sets the prices.
 
 75
-00:06:29.000 --> 00:06:35.060
+00:06:32.800 --> 00:06:38.860
 Her sessions, her photos, her voucher and her programme, all on one record.
 
 76
-00:06:35.500 --> 00:06:39.280
+00:06:39.300 --> 00:06:43.080
 Genesys. Built with the clinics that use it.
 

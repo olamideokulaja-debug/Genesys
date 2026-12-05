@@ -153,234 +153,234 @@ name, hospital number and date of birth when that link is full.
 A second copy of a label asks why, and the count is kept.
 
 39
-00:03:29.000 --> 00:03:31.950
+00:03:29.000 --> 00:03:31.940
 Every hand-over is recorded by one person.
 
 40
-00:03:32.400 --> 00:03:38.550
+00:03:32.400 --> 00:03:38.160
 Nothing changes on the record until a second person confirms it, from their own account.
 
 41
-00:03:39.000 --> 00:03:44.960
+00:03:38.600 --> 00:03:44.860
 The second embryologist sees it on the Laboratory tab, waiting for a witness.
 
 42
-00:03:45.500 --> 00:03:48.170
+00:03:45.400 --> 00:03:47.760
 Nobody can witness their own.
 
 43
-00:03:48.600 --> 00:03:53.090
+00:03:48.200 --> 00:03:52.610
 Once witnessed, the hand-over carries both names.
 
 44
-00:03:53.500 --> 00:03:57.180
+00:03:53.000 --> 00:03:56.470
 The embryologist grades each embryo.
 
 45
-00:03:57.600 --> 00:04:02.500
+00:03:56.900 --> 00:04:01.530
 The Istanbul consensus for day 2 and day 3 embryos.
 
 46
-00:04:03.000 --> 00:04:09.300
+00:04:02.000 --> 00:04:09.400
 Gardner for blastocysts: expansion, inner cell mass and trophectoderm.
 
 47
-00:04:09.700 --> 00:04:16.030
-The grade is the embryologist's, and Genesys works none out.
+00:04:09.900 --> 00:04:12.940
+Each grade is the embryologist's own.
 
 48
-00:04:16.500 --> 00:04:21.630
+00:04:13.400 --> 00:04:19.100
 Assisted hatching is recorded with its method and the embryos hatched.
 
 49
-00:04:22.100 --> 00:04:26.750
+00:04:19.500 --> 00:04:23.930
 Genetic test results are entered as the reporting laboratory wrote them.
 
 50
-00:04:29.600 --> 00:04:32.870
+00:04:26.800 --> 00:04:30.070
 A second embryo is frozen under a storage consent.
 
 51
-00:04:33.300 --> 00:04:39.750
+00:04:30.500 --> 00:04:36.950
 The consent records what it covers, who signed, and the renewal date written on the form.
 
 52
-00:04:40.200 --> 00:04:41.739
+00:04:37.400 --> 00:04:41.571
 The embryo goes into a named tank, by canister and
 
 53
-00:04:41.739 --> 00:04:43.710
+00:04:41.571 --> 00:04:46.910
 position, and the move is witnessed like every other hand-over.
 
 54
-00:04:50.200 --> 00:04:56.830
+00:04:47.400 --> 00:04:54.030
 The laboratory sees each tank's contents, whose they are, and under which consent.
 
 55
-00:04:57.300 --> 00:05:03.870
+00:04:54.500 --> 00:05:01.070
 Renewals due lists every storage consent with something under it, soonest first.
 
 56
-00:05:04.300 --> 00:05:08.190
+00:05:01.500 --> 00:05:05.390
 Any item can be found from the code on its label.
 
 57
-00:05:08.600 --> 00:05:13.170
+00:05:05.800 --> 00:05:10.370
 If a patient withdraws consent, the material stays where
 
 58
-00:05:13.170 --> 00:05:16.760
+00:05:10.370 --> 00:05:13.960
 it is and moves to the top of Renewals due.
 
 59
-00:05:19.600 --> 00:05:22.340
+00:05:16.800 --> 00:05:19.540
 Some couples need a donor or a surrogate.
 
 60
-00:05:22.800 --> 00:05:28.380
+00:05:20.000 --> 00:05:25.580
 Donors sit on their own register, with screening results entered as reported.
 
 61
-00:05:28.800 --> 00:05:31.480
+00:05:26.000 --> 00:05:28.680
 A donor is approved by a doctor with a
 
 62
-00:05:31.480 --> 00:05:35.640
+00:05:28.680 --> 00:05:32.840
 written reason, and only an approved donor can be matched.
 
 63
-00:05:36.100 --> 00:05:39.870
+00:05:33.300 --> 00:05:37.070
 The match reaches the couple record as a code alone.
 
 64
-00:05:40.400 --> 00:05:47.390
+00:05:37.600 --> 00:05:44.590
 Who the donor is shows only to the roles the clinic names, and every look is audited.
 
 65
-00:05:47.800 --> 00:05:53.640
+00:05:45.000 --> 00:05:50.840
 A surrogacy case keeps the surrogate, the agreement and a dated history.
 
 66
-00:05:56.500 --> 00:05:59.480
+00:05:53.700 --> 00:05:56.680
 Transfer needs its own signed consent.
 
 67
-00:05:59.900 --> 00:06:06.700
+00:05:57.100 --> 00:06:03.900
 Here, on a surrogate's cycle with none recorded, the missing consents show in red.
 
 68
-00:06:07.200 --> 00:06:11.800
+00:06:04.400 --> 00:06:09.000
 Genesys refuses the step, and says where to record the form.
 
 69
-00:06:12.200 --> 00:06:16.958
+00:06:09.400 --> 00:06:14.158
 Ifeoma and Yakubu signed theirs, so on day 5 her transfer
 
 70
-00:06:16.958 --> 00:06:21.800
+00:06:14.158 --> 00:06:19.000
 is recorded, and the step shows the consent it relies on.
 
 71
-00:06:22.300 --> 00:06:26.550
+00:06:19.500 --> 00:06:23.750
 In the laboratory, the transfer hand-over is witnessed too.
 
 72
-00:06:29.400 --> 00:06:31.830
+00:06:26.600 --> 00:06:28.310
 Eleven days later, the test.
 
 73
-00:06:32.300 --> 00:06:35.620
+00:06:28.700 --> 00:06:31.850
 The pregnancy test is positive.
 
 74
-00:06:36.000 --> 00:06:41.150
+00:06:32.300 --> 00:06:37.720
 Genesys offers to open her antenatal record, without registering her again.
 
 75
-00:06:41.600 --> 00:06:48.320
-The doctor enters the expected date of delivery, and the date is the clinician's.
+00:06:38.200 --> 00:06:44.280
+The doctor enters the expected date of delivery, as the clinician dated the pregnancy.
 
 76
-00:06:48.800 --> 00:06:55.350
+00:06:44.700 --> 00:06:51.620
 Her antenatal classes are booked from the same antenatal list, and a nurse marks who attended.
 
 77
-00:06:55.800 --> 00:07:01.070
+00:06:52.100 --> 00:06:57.480
 A cycle closes only with one of the clinic's own outcome definitions.
 
 78
-00:07:01.500 --> 00:07:07.360
+00:06:57.900 --> 00:07:03.790
 The administrator writes them, each kept with who wrote it and where it came from.
 
 79
-00:07:07.800 --> 00:07:12.448
+00:07:04.300 --> 00:07:09.229
 The outcome report counts the cycles started in a period, the steps
 
 80
-00:07:12.448 --> 00:07:17.720
+00:07:09.229 --> 00:07:14.820
 they reached, and the outcomes they closed with, in the clinic's own words.
 
 81
-00:07:18.200 --> 00:07:24.359
-The clinic ticks the outcomes that count, and the rate shows against
+00:07:15.200 --> 00:07:19.556
+The clinic ticks the outcomes that count, and the rate
 
 82
-00:07:24.359 --> 00:07:30.970
-3 denominators side by side, so the working shows. Genesys chooses none.
+00:07:19.556 --> 00:07:24.800
+shows against 3 denominators side by side, so the working shows.
 
 83
-00:07:31.400 --> 00:07:35.791
+00:07:25.300 --> 00:07:29.760
 It also counts the pregnancies started here and delivered
 
 84
-00:07:35.791 --> 00:07:39.720
+00:07:29.760 --> 00:07:33.750
 here, and every reading of the report is recorded.
 
 85
-00:07:42.600 --> 00:07:45.140
+00:07:36.600 --> 00:07:39.140
 Fertility care is often sold as a package.
 
 86
-00:07:45.600 --> 00:07:54.440
+00:07:39.600 --> 00:07:48.440
 Finance sets each package, its price, and what it includes: visits, tests, scans and medicines.
 
 87
-00:07:54.900 --> 00:07:59.640
+00:07:48.900 --> 00:07:53.640
 The desk sells it, and each use is recorded against it.
 
 88
-00:08:00.100 --> 00:08:03.970
+00:07:54.100 --> 00:07:57.970
 A use beyond what is included is refused.
 
 89
-00:08:04.400 --> 00:08:09.780
+00:07:58.400 --> 00:08:03.780
 The balance shows what is paid, what is still owed, and what is left.
 
 90
-00:08:10.200 --> 00:08:13.790
+00:08:04.200 --> 00:08:07.790
 And the patient sees the same balance on her phone.
 
 91
-00:08:16.700 --> 00:08:22.550
+00:08:10.700 --> 00:08:16.550
 Fertility is switched on hospital by hospital, and everything here is hidden where it is off.
 
 92
-00:08:23.000 --> 00:08:31.090
+00:08:17.000 --> 00:08:25.090
 Each person sees what their role allows: the doctor, the embryologist, the desk, finance.
 
 93
-00:08:31.500 --> 00:08:36.289
+00:08:25.500 --> 00:08:30.289
 The administrator adds the hospital's own theatre procedures,
 
 94
-00:08:36.289 --> 00:08:41.000
+00:08:30.289 --> 00:08:35.000
 such as laparoscopy and hysteroscopy, and its own theatres.
 
 95
-00:08:41.400 --> 00:08:45.910
+00:08:35.400 --> 00:08:39.910
 From the first consultation to the antenatal booking, one record.
 
 96
-00:08:46.400 --> 00:08:49.890
+00:08:40.400 --> 00:08:43.890
 Genesys. Built with the clinics that use it.
 
