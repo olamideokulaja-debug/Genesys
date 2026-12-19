@@ -28,6 +28,9 @@ NAV = [
    ("genesys-patient.html","Genesys Patient","For patients","The phone app for patients of Genesys hospitals."),
    ("genesys-fertility.html","Genesys Fertility","Fertility clinics","Couples, cycles, embryology and storage on one record."),
    ("genesys-aesthetics.html","Genesys Aesthetics","Aesthetics &amp; lifestyle","Sessions, photos, skin and wellness records, programmes."),
+   ("genesys-laboratory.html","Genesys Laboratory","Laboratories","Every sample tracked, every result checked twice."),
+   ("genesys-pharmacy.html","Genesys Pharmacy","Pharmacies","Vetting, hand-over, controlled drugs and stock."),
+   ("genesys-accounting.html","Accounting connectors","QuickBooks &middot; Zoho","Bills and payments sent to your accounting software."),
  ]),
  ("who-we-serve.html","Who we serve","g4",[
    ("who-we-serve.html","Everyone we serve","Overview","Four seats at the table, one system underneath."),

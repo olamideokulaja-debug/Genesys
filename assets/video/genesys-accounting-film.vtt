@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.800 --> 00:00:25.280
+Every visit at a hospital ends in a bill, and every bill ends up in the accounts. Many finance teams type each one in twice: once at the front desk, and again in their accounting software. Genesys V3 now sends invoices and payments straight to QuickBooks Online or Zoho Books. This film shows how a hospital switches it on, and what arrives on the other side.
+
+00:00:30.203 --> 00:00:40.123
+Dr Bala owns the hospital. Only an administrator or the owner can connect accounting software. She opens Settings and the QuickBooks tab.
+
+00:00:46.203 --> 00:00:56.123
+She presses Connect QuickBooks. Genesys asks her to confirm that invoices and payments from new visits will go to the hospital's books every 15 minutes.
+
+00:00:56.703 --> 00:01:03.423
+Intuit asks whether to let Genesys in. She allows it, and she is back in Genesys, connected.
+
+00:01:12.803 --> 00:01:20.403
+Open Settings, then QuickBooks, and connect. Intuit asks once, and the hospital's company is linked.
+
+00:01:25.003 --> 00:01:38.763
+Nothing is sent until Genesys knows where the income goes. Dr Bala chooses the income account from the hospital's own list in QuickBooks, and saves it. From now on, Genesys sends every 15 minutes.
+
+00:01:47.203 --> 00:01:53.363
+Choose the income account and save. Sending starts on its own, every 15 minutes.
+
+00:01:59.003 --> 00:02:10.283
+Two patients were seen earlier today. AXA Mansard Health covers Ronke Adewale's visit in full, so her bill goes to the HMO. Tunde Bakare pays for himself.
+
+00:02:11.403 --> 00:02:23.003
+At the front desk, Ngozi opens Tunde's bill and takes the ₦11,000 in cash. That is all the front desk does. Nobody types these bills anywhere else.
+
+00:02:35.603 --> 00:02:41.363
+The visit is billed and paid at the front desk. The bill now waits for the next send.
+
+00:02:47.503 --> 00:02:55.503
+Genesys would send these bills within 15 minutes. Dr Bala does not want to wait, so she presses Send now.
+
+00:03:06.003 --> 00:03:15.043
+A few seconds later, the totals move from 75 invoices and 11 payments to 77 invoices and 12 payments.
+
+00:03:18.503 --> 00:03:28.183
+What happened shows the send: 2 invoices and 1 payment, with no problems. If anything could not be sent, it would show here with the reason.
+
+00:03:30.203 --> 00:03:36.603
+Press Send now, or wait for the next send. What happened shows each send and its result.
+
+00:03:42.603 --> 00:03:53.483
+Now the finance team opens QuickBooks Online. Ronke's invoice is there, under AXA Mansard Health, dated the day of the visit, waiting for the HMO to pay.
+
+00:04:04.103 --> 00:04:12.503
+Tunde's invoice sits under Cash patients, already marked paid. The patient's name and anything clinical stay in Genesys.
+
+00:04:18.203 --> 00:04:23.963
+In QuickBooks, each invoice sits under its payer, and desk payments are applied to it.
+
+00:04:35.603 --> 00:04:42.323
+The Zoho Books tab works the same way. Dr Bala presses Connect Zoho Books and confirms.
+
+00:04:53.603 --> 00:05:03.283
+Zoho asks whether to let Genesys in. She allows it. Genesys checks that the organisation keeps its books in naira, and it is connected.
+
+00:05:19.503 --> 00:05:26.943
+Open Settings, then Zoho Books, and connect. Zoho asks once, and the organisation is linked.
+
+00:05:33.643 --> 00:05:47.323
+Dr Bala presses Send now. What happened shows 3 invoices and 2 payments sent to Zoho Books: Segun's visit, and the 2 earlier visits, which Zoho Books had not received yet.
+
+00:05:49.843 --> 00:05:54.723
+Press Send now. What happened shows what went to Zoho Books.
+
+00:06:02.243 --> 00:06:18.003
+In Zoho Books, Segun's invoice is under Cash patients. Everyone who pays for themselves goes to that one customer, and the hospital number in the notes shows whose visit it was. The patient's name and anything clinical stay in Genesys.
+
+00:06:18.243 --> 00:06:22.163
+The payment is applied, and the invoice is marked paid.
+
+00:06:27.543 --> 00:06:32.583
+In Zoho Books, the invoice sits under Cash patients, marked paid.
+
+00:06:36.543 --> 00:06:51.503
+Once it is switched on, the front desk bills and takes payments as before, and the accounts arrive in QuickBooks Online or Zoho Books by themselves. On our demonstration hospital, every send in this film went through with no problems.
+
+00:06:52.003 --> 00:06:59.523
+If your hospital already uses Genesys, an administrator or the owner can switch it on today, under Settings.

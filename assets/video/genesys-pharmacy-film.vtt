@@ -1,0 +1,262 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:02.850
+This is Genesys for the pharmacy.
+
+2
+00:00:03.220 --> 00:00:09.390
+Prescriptions arrive from the doctor ready to vet, with checks for allergies, doses and kidney function.
+
+3
+00:00:09.640 --> 00:00:16.270
+The pharmacist vets, prices and hands over each medicine, and stock comes off the shelf as it goes.
+
+4
+00:00:16.520 --> 00:00:22.650
+The store flags low and expiring stock, and traces a recalled batch to the shelf it sits on.
+
+5
+00:00:22.860 --> 00:00:25.870
+Here is a day's work in a Genesys pharmacy.
+
+6
+00:00:26.120 --> 00:00:28.650
+All patients shown are demonstration data.
+
+7
+00:00:33.425 --> 00:00:37.079
+Amaka opens the prescriptions waiting to be vetted.
+
+8
+00:00:37.079 --> 00:00:40.088
+Patience Okon has 1 medicine, amoxicillin.
+
+9
+00:00:43.925 --> 00:00:47.365
+Genesys flags that no creatinine has been measured.
+
+10
+00:00:47.365 --> 00:00:50.063
+Amaka confirms her checks, then vets it.
+
+11
+00:00:58.390 --> 00:01:05.670
+Open the prescription, confirm the allergy and dose checks, and vet it. It then waits under To dispense.
+
+12
+00:01:10.975 --> 00:01:14.705
+Emeka Nwosu has 5 medicines on 1 prescription.
+
+13
+00:01:23.475 --> 00:01:29.474
+Genesys flags 2 of them, lisinopril and aspirin, because no creatinine has been measured.
+
+14
+00:01:29.474 --> 00:01:34.327
+Amaka confirms the allergy check once, then the dose check line by line.
+
+15
+00:01:42.975 --> 00:01:45.285
+All 5 are vetted under her name.
+
+16
+00:01:49.003 --> 00:01:57.803
+Confirm the allergy check once and the dose check on every line, then vet all 5. They wait under To dispense.
+
+17
+00:02:03.105 --> 00:02:07.751
+Blessing Nwachukwu is prescribed paracetamol, which is priced by the tablet.
+
+18
+00:02:15.605 --> 00:02:20.530
+Genesys asks how much to give. Amaka enters 18 tablets.
+
+19
+00:02:21.605 --> 00:02:28.797
+18 tablets, ₦360, go on the bill, and the patient pays at the front desk before it is given out.
+
+20
+00:02:28.797 --> 00:02:31.719
+Then she does the 2 checks and vets it.
+
+21
+00:02:37.337 --> 00:02:46.137
+Amaka enters 18 tablets, ₦360 goes on the bill, and she vets it. It now waits under To dispense.
+
+22
+00:02:51.432 --> 00:02:54.630
+Vetted prescriptions wait under To dispense.
+
+23
+00:03:08.932 --> 00:03:14.291
+Amaka hands over Emeka Nwosu's 5 medicines, and stock comes off the shelf.
+
+24
+00:03:17.207 --> 00:03:25.047
+Open To dispense, press Dispense and hand over all 5 medicines. Stock comes off the shelf as you hand it over.
+
+25
+00:03:30.342 --> 00:03:33.180
+Next, a medicine that is not on the shelf.
+
+26
+00:03:45.842 --> 00:03:49.854
+Amaka tries to hand over 15 capsules to Patience Okon.
+
+27
+00:03:51.042 --> 00:03:55.968
+Genesys refuses, because the item is not on the stock register for this pharmacy.
+
+28
+00:03:58.542 --> 00:04:09.064
+She queries the prescription back to the prescriber, and writes that there are no amoxicillin 500 mg capsules on the shelf, asking for another antibiotic that is in stock.
+
+29
+00:04:35.342 --> 00:04:37.142
+It goes back to the prescriber.
+
+30
+00:04:41.080 --> 00:04:48.360
+Genesys will not hand over an item that is not on the stock register, so Amaka queries it back to the prescriber.
+
+31
+00:04:53.649 --> 00:04:59.507
+Medicines sold without a prescription are entered at the front desk and still pass through the pharmacist.
+
+32
+00:05:09.149 --> 00:05:13.675
+Glory Madu asked for 1 sachet of 10 paracetamol tablets.
+
+33
+00:05:13.675 --> 00:05:16.503
+Amaka chooses sachets and enters 1.
+
+34
+00:05:20.649 --> 00:05:22.929
+₦150 goes on the bill.
+
+35
+00:05:23.329 --> 00:05:30.365
+Genesys warns that no dose is stored, so nothing has checked it, and asks her to read the line herself.
+
+36
+00:05:30.365 --> 00:05:31.185
+She vets it.
+
+37
+00:05:41.149 --> 00:05:47.290
+At hand-over, Genesys gives out what was priced at vetting: 1 sachet, 10 tablets.
+
+38
+00:05:51.727 --> 00:06:01.487
+A sale without a prescription still passes the pharmacist. Amaka prices 1 sachet at ₦150, vets it and hands it over.
+
+39
+00:06:14.779 --> 00:06:19.311
+Amaka prints the medicine labels for what has been given out, 8 to a sheet.
+
+40
+00:06:20.679 --> 00:06:24.779
+She unticks the 2 paracetamol sales made without a prescription.
+
+41
+00:06:33.820 --> 00:06:40.940
+Open Print medicine labels, untick the 2 sales made without a prescription, and see the sheet first.
+
+42
+00:06:56.224 --> 00:07:00.781
+Morphine is a controlled drug. The register shows 20 in stock.
+
+43
+00:07:02.224 --> 00:07:10.051
+Amaka chooses morphine and makes an entry for a dose given: a quantity of 1, the patient's hospital number, and a note.
+
+44
+00:07:46.724 --> 00:07:49.590
+It counts once a second person witnesses it.
+
+45
+00:07:53.136 --> 00:08:00.976
+Amaka enters 1 dose of morphine given to a patient. It counts once a second person witnesses it from their own sign-in.
+
+46
+00:08:15.258 --> 00:08:20.996
+The Store screen shows the whole hospital's stock. Amaka opens each alert in turn.
+
+47
+00:08:21.658 --> 00:08:25.710
+Artemether-lumefantrine has expired, and cannot be given out.
+
+48
+00:08:30.258 --> 00:08:35.564
+6 items are at or below their reorder level, each with a suggested amount.
+
+49
+00:08:39.258 --> 00:08:42.850
+A batch of aspirin expires in 76 days.
+
+50
+00:08:49.258 --> 00:08:52.431
+And some omeprazole has no expiry date recorded.
+
+51
+00:08:59.777 --> 00:09:09.457
+Open each alert on the Store screen. Each says what to do: write off, restock, give out first, or record the expiry.
+
+52
+00:09:29.738 --> 00:09:32.799
+Amaka receives a delivery into the main store.
+
+53
+00:09:44.238 --> 00:09:51.777
+She records 20 sachets of oral rehydration salts, the batch number, the expiry date and the manufacturer.
+
+54
+00:10:01.738 --> 00:10:04.431
+The 20 sachets go into the main store.
+
+55
+00:10:11.457 --> 00:10:19.457
+Choose the item, type how many, the batch and the expiry, and receive it. The 20 sachets go into the main store.
+
+56
+00:10:39.734 --> 00:10:41.972
+Amaka records a recall.
+
+57
+00:10:41.972 --> 00:10:50.728
+She enters the manufacturer, Eko Pharma, the batch number, AMX2611, and the recall notice.
+
+58
+00:11:17.734 --> 00:11:22.784
+Genesys shows where the batch went: 10 units on the shelf in the main store.
+
+59
+00:11:23.934 --> 00:11:26.553
+She quarantines it, and they come off the shelf.
+
+60
+00:11:31.290 --> 00:11:38.570
+Enter the maker and the batch, and Genesys shows where it went. Quarantine it, and its 10 units come off the shelf.
+
+61
+00:11:41.017 --> 00:11:44.087
+Every prescription vetted under the pharmacist's name.
+
+62
+00:11:44.197 --> 00:11:46.567
+Every controlled drug entry witnessed.
+
+63
+00:11:47.017 --> 00:11:50.087
+Every batch traced from delivery to the shelf.
+
+64
+00:11:50.237 --> 00:11:53.647
+To see Genesys in your own pharmacy, book a demo.
+
+65
+00:11:53.857 --> 00:12:02.067
+Call +234 704 799 9337, or visit genesyshealth.app.
+
